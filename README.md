@@ -16,3 +16,7 @@ Small extensions for Chrome and Edge, one folder each. The same package runs in 
 
 After pulling changes, press the reload icon on the extension's card.
 A managed work browser may block unpacked extensions; only IT can change that.
+
+## License
+
+[MIT](LICENSE)
